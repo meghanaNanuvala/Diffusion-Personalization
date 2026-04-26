@@ -1,0 +1,42 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===== Environments =====
+*.env
+.env/
+*.venv/
+venv/
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== Outputs (models, checkpoints) =====
+models/outputs/
+outputs/
+
+# ===== Data =====
+models/inputs/class_data/
+models/inputs/subjects/
+*.png
+*.jpg
+*.jpeg
+
+# ===== Eval artifacts =====
+models/eval/
+
+# ===== HuggingFace cache =====
+.cache/
+~/.cache/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== System =====
+.DS_Store
+
+diffusers/
+trl/

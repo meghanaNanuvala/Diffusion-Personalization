@@ -1,0 +1,3 @@
+a photo of <new1> dog in the park
+a photo of <new1> dog wearing sunglasses
+a photo of <new1> dog as a cartoon
